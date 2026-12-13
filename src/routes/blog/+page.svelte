@@ -1,8 +1,21 @@
 <script lang="ts">
 	import { SectionHeader } from '$lib/components';
 	import { formatDate } from '$lib/posts';
+	import ogManifest from '$lib/og-manifest.json';
 	export let data;
 </script>
+
+<svelte:head>
+	<title>{data.meta.title}</title>
+	<meta name="description" content={data.meta.description} />
+	<meta property="og:title" content={data.meta.title} />
+	<meta property="og:description" content={data.meta.description} />
+	<meta property="og:type" content="website" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content={data.meta.title} />
+	<meta name="twitter:description" content={data.meta.description} />
+	<meta name="twitter:image" content="https://justfielding.com/img/og/home.{ogManifest['/']}.png" />
+</svelte:head>
 
 <section id="posts">
 	<SectionHeader id="posts">Posts</SectionHeader>
