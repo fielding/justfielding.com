@@ -5,7 +5,6 @@ node_modules
 /src/lib/og-manifest.json
 .output
 .vercel
-.netlify
 .wrangler
 /.svelte-kit
 /build

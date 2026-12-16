@@ -1,0 +1,17 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "justfielding",
+	"account_id": "63000f3c2314e8f4f0e67012cbc05a13", // fielding@justfielding.com
+	"main": "worker/index.js",
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "./build",
+		"binding": "ASSETS",
+		"run_worker_first": ["/api/*"]
+	},
+	"routes": [
+		{ "pattern": "justfielding.com", "custom_domain": true },
+		{ "pattern": "www.justfielding.com", "custom_domain": true }
+	],
+	"observability": { "enabled": true }
+}

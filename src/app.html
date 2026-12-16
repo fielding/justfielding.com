@@ -10,7 +10,7 @@
 		<div style="display: contents">%sveltekit.body%</div>
 		<script>
 			try {
-				fetch('/.netlify/functions/log?p=' + encodeURIComponent(location.pathname), {
+				fetch('/api/log?p=' + encodeURIComponent(location.pathname), {
 					method: 'POST',
 					keepalive: true
 				});
